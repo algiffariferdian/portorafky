@@ -1,7 +1,5 @@
-"use client"
-
 import { useState, useEffect } from "react"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion, AnimatePresence } from "motion/react"
 import { ArrowUp } from "lucide-react"
 import { useTheme } from "../context/ThemeContext"
 

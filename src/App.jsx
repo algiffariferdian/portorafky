@@ -1,11 +1,12 @@
-"use client";
+import { MotionConfig } from "motion/react";
 import { ThemeProvider, useTheme } from "./context/ThemeContext";
 import { LanguageProvider } from "./context/LanguageContext";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/Sections/HeroSection";
-import SkillSection from "./components/Sections/SkillSection";
+import CareerSection from "./components/Sections/CareerSection";
 import WorkSection from "./components/Sections/WorkSection";
-import AboutSection from "./components/Sections/AboutSection";
+import EducationCredentialsSection from "./components/Sections/EducationCredentialsSection";
+import SkillSection from "./components/Sections/SkillSection";
 import ContactSection from "./components/Sections/ContactSection";
 import Footer from "./components/Footer";
 import ScrollToTopButton from "./components/ScrollToTopButton";
@@ -21,9 +22,10 @@ const AppContent = () => {
     >
       <Navbar />
       <HeroSection />
-      <SkillSection />
+      <CareerSection />
       <WorkSection />
-      <AboutSection />
+      <EducationCredentialsSection />
+      <SkillSection />
       <ContactSection />
       <Footer />
       <ScrollToTopButton />
@@ -33,11 +35,13 @@ const AppContent = () => {
 
 const App = () => {
   return (
-    <ThemeProvider>
-      <LanguageProvider>
-        <AppContent />
-      </LanguageProvider>
-    </ThemeProvider>
+    <MotionConfig reducedMotion="user">
+      <ThemeProvider>
+        <LanguageProvider>
+          <AppContent />
+        </LanguageProvider>
+      </ThemeProvider>
+    </MotionConfig>
   );
 };
 

@@ -4,7 +4,13 @@ const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
   const [currentLanguage, setCurrentLanguage] = useState(
-    localStorage.getItem("language") || "en"
+    () => {
+      try {
+        return window.localStorage.getItem("language") === "en" ? "en" : "id";
+      } catch {
+        return "id";
+      }
+    }
   );
 
   const toggleLanguage = () => {
@@ -13,7 +19,12 @@ export const LanguageProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    localStorage.setItem("language", currentLanguage);
+    document.documentElement.lang = currentLanguage;
+    try {
+      window.localStorage.setItem("language", currentLanguage);
+    } catch {
+      // The selected language still works for this session when storage is unavailable.
+    }
   }, [currentLanguage]);
 
   return (
@@ -29,4 +40,5 @@ export const LanguageProvider = ({ children }) => {
   );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useLanguage = () => useContext(LanguageContext);

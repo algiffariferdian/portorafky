@@ -1,7 +1,5 @@
-"use client";
-
 import React, { useState } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion } from "motion/react";
 import { useTheme } from "../../context/ThemeContext";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../utils/translations";
@@ -13,7 +11,6 @@ const ContactSection = () => {
   const { currentLanguage } = useLanguage();
   const t = translations[currentLanguage];
   const ref = React.useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.1 });
 
   // Form state
   const [formData, setFormData] = useState({
@@ -87,11 +84,11 @@ const ContactSection = () => {
 
     if (validateForm()) {
       // Format message for WhatsApp
-      const whatsappMessage = `Halo! Saya ${formData.name}%0A%0AEmail: ${formData.email}%0A%0APesan: ${formData.message}`;
-      const whatsappUrl = `https://wa.me/6285759328890?text=${whatsappMessage}`;
+      const whatsappMessage = `Halo! Saya ${formData.name}\n\nEmail: ${formData.email}\n\nPesan: ${formData.message}`;
+      const whatsappUrl = `https://wa.me/6285759328890?text=${encodeURIComponent(whatsappMessage)}`;
 
       // Open WhatsApp in new tab
-      window.open(whatsappUrl, "_blank");
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
       // Reset form
       setFormData({
@@ -105,7 +102,7 @@ const ContactSection = () => {
   return (
     <section
       id="contact"
-      className={`py-10 md:py-16 px-4 transition-all duration-500 ${themeClasses.bg} ${themeClasses.text}`}
+      className={`scroll-mt-24 py-8 md:py-10 px-4 transition-all duration-500 ${themeClasses.bg} ${themeClasses.text}`}
     >
       <div className="max-w-7xl mx-auto">
         <motion.h2
@@ -153,7 +150,11 @@ const ContactSection = () => {
                     >
                       {t[item.label.toLowerCase() + "Label"]}
                     </p>
-                    <p className="text-lg font-semibold">{item.value}</p>
+                    <p className="text-lg font-semibold">
+                      {typeof item.value === "string"
+                        ? item.value
+                        : item.value?.[currentLanguage] ?? ""}
+                    </p>
                   </div>
                 </motion.div>
               ))}
@@ -161,7 +162,7 @@ const ContactSection = () => {
             <h3 className="text-2xl font-semibold mt-8 mb-4">
               {t.connectWithMe}
             </h3>
-            <p className={`text-sm ${themeClasses.textSecondary} mb-3`}>
+            <p className={`text-justify text-sm ${themeClasses.textSecondary} mb-3`}>
               {t.connectDesc}
             </p>
             <div className="flex space-x-6">
@@ -186,7 +187,7 @@ const ContactSection = () => {
             className={`p-8 rounded-xl shadow-lg ${themeClasses.cardBg} ${themeClasses.border} border`}
           >
             <h3 className="text-2xl font-semibold mb-6">{t.sendMessage}</h3>
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} noValidate className="space-y-6">
               <motion.div variants={itemVariants}>
                 <label
                   htmlFor="name"
@@ -200,15 +201,18 @@ const ContactSection = () => {
                   name="name"
                   value={formData.name}
                   onChange={handleInputChange}
+                  aria-invalid={Boolean(errors.name)}
+                  aria-describedby={errors.name ? "name-error" : undefined}
                   className={`w-full p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-200 ${
                     errors.name
                       ? themeClasses.inputError
                       : `${themeClasses.inputBg} border-gray-300`
                   }`}
                   placeholder={t.yourName}
+                  required
                 />
                 {errors.name && (
-                  <p className="text-red-500 text-sm mt-1">{errors.name}</p>
+                  <p id="name-error" className="text-red-500 text-sm mt-1">{errors.name}</p>
                 )}
               </motion.div>
 
@@ -225,15 +229,18 @@ const ContactSection = () => {
                   name="email"
                   value={formData.email}
                   onChange={handleInputChange}
+                  aria-invalid={Boolean(errors.email)}
+                  aria-describedby={errors.email ? "email-error" : undefined}
                   className={`w-full p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-200 ${
                     errors.email
                       ? themeClasses.inputError
                       : `${themeClasses.inputBg} border-gray-300`
                   }`}
                   placeholder={t.yourEmail}
+                  required
                 />
                 {errors.email && (
-                  <p className="text-red-500 text-sm mt-1">{errors.email}</p>
+                  <p id="email-error" className="text-red-500 text-sm mt-1">{errors.email}</p>
                 )}
               </motion.div>
 
@@ -247,18 +254,21 @@ const ContactSection = () => {
                 <textarea
                   id="message"
                   name="message"
-                  rows="4"
+                  rows={4}
                   value={formData.message}
                   onChange={handleInputChange}
+                  aria-invalid={Boolean(errors.message)}
+                  aria-describedby={errors.message ? "message-error" : undefined}
                   className={`w-full p-3 rounded-md border focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-200 ${
                     errors.message
                       ? themeClasses.inputError
                       : `${themeClasses.inputBg} border-gray-300`
                   }`}
                   placeholder={t.yourMessage}
+                  required
                 ></textarea>
                 {errors.message && (
-                  <p className="text-red-500 text-sm mt-1">{errors.message}</p>
+                  <p id="message-error" className="text-red-500 text-sm mt-1">{errors.message}</p>
                 )}
               </motion.div>
 

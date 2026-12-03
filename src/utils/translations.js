@@ -1,82 +1,53 @@
 export const translations = {
   en: {
-    // Navbar
+    // Navigation
     home: "Home",
-    skills: "Skills",
-    work: "Work",
-    about: "About",
+    experience: "Experience",
+    skills: "Strengths",
+    work: "Projects",
+    myWork: "Projects",
     contact: "Contact",
+    openMenu: "Open navigation menu",
+    closeMenu: "Close navigation menu",
     darkMode: "Dark",
     lightMode: "Light",
-    darkTheme: "Dark Theme",
-    indonesianLanguage: "Bahasa Indonesia",
 
-    // Hero Section
-    fullStackDeveloper: "Full Stack Developer",
-    buildingDigital: "Building Digital",
-    experiences: "Experiences",
-    thatMatter: "that matter",
-    heroDescription:
-      "I craft beautiful, functional web and mobile applications with modern technologies and thoughtful user experiences.",
-    heroDescriptionLong:
-      "I craft beautiful, functional web and mobile applications with modern technologies and thoughtful user experiences. Passionate about creating solutions that solve real problems.",
-    curriculumVitae: "Curriculum Vitae",
+    // Hero
+    heroTitleLead: "Learning new things.",
+    heroTitleAccent: "Adaptable.",
+    heroTitleEnd: "Ready to contribute.",
+    heroIntro:
+      "An Informatics graduate with an understanding of data management and administration, plus skills in analysis, system design, and development. Experienced in application projects and company operations.",
+    viewExperience: "View Experience",
     getInTouch: "Get in Touch",
-    yearsExperience: "Years Experience",
-    projects: "Projects",
 
-    // Skills Section
-    mySkills: "My Skills",
-    frontend: "Frontend",
-    backend: "Backend",
-    database: "Database",
-    devops: "DevOps",
-    frontendDesc: "Crafting beautiful, responsive user interfaces.",
-    backendDesc: "Building robust server-side solutions",
-    databaseDesc: "Designing and implementing efficient databases",
-    devopsDesc: "Ensuring smooth deployment and scaling",
+    mySkills: "Strength",
+    skillsIntro: "Capabilities across administration, analysis, communication, and digital tools.",
+    workIntro:
+      "Projects in application development and digital tools.",
 
-    // Work Section
-    myWork: "My Work",
+    // Experience and credentials
+    experienceTitle: "Experience & Project",
+    experienceIntro:
+      "Professional experience, followed by project work.",
+    educationLanguagesTitle: "Education & Languages",
+    educationLanguagesIntro: "Formal education and language proficiency.",
+    workExperience: "Professional Experience",
+    educationTitle: "Education",
+    languagesTitle: "Languages",
+    trainingTitle: "Training",
+    certificationTitle: "Certifications",
+    achievementTitle: "Achievements",
+    credentialsTitle: "Training & Credentials",
+    credentialsIntro: "Choose a category to see the details.",
+    evidenceCaption: "Related documentation",
+    evidenceImageAlt: "Landscape evidence placeholder",
 
-    // About Section
-    aboutMe: "About Me",
-    myJourney: "My Journey",
-    myStatsPassions: "My Stats & Passions",
-    whatDrivesMe: "What Drives Me",
-    yearsOfExperience: "Years of experience",
-    projectsCompleted: "Projects completed",
-    awardsReceived: "Awards received",
-    hoursOfCoding: "Hours of coding",
-
-    // About Journey
-    androidDeveloper: "Android Developer",
-    androidDevDesc:
-      "Developed and maintained native Android applications with a focus on performance, scalability, and seamless user experience using Kotlin and Java.",
-    ecommerceOutreach: "E-Commerce Application Outreach",
-    ecommerceDesc:
-      "Conducted training and outreach sessions on utilizing e-commerce applications to boost online sales for students in SMK Negeri 2 Kota Depok.",
-    fullStackDevRole: "Full Stack Developer",
-    fullStackDesc:
-      "Led a cross-functional team in building and deploying scalable web applications, overseeing both frontend and backend development with modern technologies like React, Node.js, and cloud infrastructure.",
-
-    // Passions
-    innovationTitle: "Innovation & Problem Solving",
-    innovationDesc:
-      "Passionate about finding creative solutions to complex challenges and building impactful products.",
-    continuousTitle: "Continuous Learning",
-    continuousDesc:
-      "Always eager to learn new technologies and improve existing skills to stay ahead in the industry.",
-    creatingTitle: "Creating Impact",
-    creatingDesc:
-      "Enjoy contributing to open-source projects and sharing knowledge with the developer community.",
-
-    // Contact Section
+    // Contact
     getInTouchTitle: "Get in Touch",
     contactInfo: "Contact Information",
     connectWithMe: "Connect with Me",
-    connectDesc:
-      "Feel free to reach out through my social channels or connect with me online.",
+    connectDesc: "Reach me by email or WhatsApp, or visit my GitHub profile.",
     sendMessage: "Send Me a Message",
     name: "Name",
     email: "Email",
@@ -88,113 +59,81 @@ export const translations = {
     emailLabel: "Email",
     phoneLabel: "Phone",
     locationLabel: "Location",
-
-    // Footer
     allRightsReserved: "All rights reserved.",
 
-    // Project Titles & Descriptions
-    inventoryTitle: "Inventory Management System",
-    inventoryDesc:
-      "A full-featured web application designed to manage product stocks, track inventory levels, and generate real-time reports for efficient warehouse operations.",
+    // Selected work
+    radeanTitle: "Radean Shoes E-Commerce",
+    radeanDesc:
+      "An online shoe store with a product catalog, cart and checkout, customer orders and reviews, and admin tools for catalog, vouchers, and Midtrans payments.",
+    uvAnimToolsTitle: "UVAnimTools",
+    uvAnimToolsDesc:
+      "A Blender add-on that turns MP4 videos into texture atlases and creates UV animation materials with frame keyframes.",
     hatTitle: "Custom Hat E-Commerce",
     hatDesc:
-      "An e-commerce website for ordering personalized hats with custom designs, built with a modern tech stack.",
-    busTitle: "Bus Management App",
-    busDesc:
-      "A Flutter-based mobile app to manage buses, employees, and routes for a transportation company.",
-    companyTitle: "Company Profile Website",
-    companyDesc:
-      "A responsive and modern company profile website built with Next.js, React, and Tailwind CSS to showcase business information, services, and contact details.",
+      "An e-commerce website for ordering personalized hats with custom designs.",
+    asarHumanityTitle: "Asar Humanity Asset & Program Reporting System",
+    asarHumanityDesc:
+      "A centralized platform for Asar Humanity's asset administration, inventory loans and returns, activity documentation, and program reporting.",
     portfolioTitle: "Personal Portfolio Website",
     portfolioDesc:
-      "A responsive personal portfolio website to showcase my projects, skills, and experience.",
-    stockTitle: "Stock Opname Warehouses App",
+      "A responsive portfolio website presenting selected work, strengths, and professional experience.",
+    stockTitle: "Warehouse Stock-Taking App",
     stockDesc:
-      "An Android application built with Java for performing real-time stock opname and inventory tracking in warehouses or retail environments.",
+      "An Android application for recording stock takes and tracking warehouse inventory.",
   },
 
   id: {
-    // Navbar
+    // Navigasi
     home: "Beranda",
+    experience: "Pengalaman",
     skills: "Keahlian",
-    work: "Karya",
-    about: "Tentang",
+    work: "Proyek",
+    myWork: "Proyek",
     contact: "Kontak",
+    openMenu: "Buka menu navigasi",
+    closeMenu: "Tutup menu navigasi",
     darkMode: "Gelap",
     lightMode: "Terang",
-    darkTheme: "Tema Gelap",
-    indonesianLanguage: "Bahasa Indonesia",
 
-    // Hero Section
-    fullStackDeveloper: "Pengembang Full Stack",
-    buildingDigital: "Membangun Pengalaman",
-    experiences: "Digital",
-    thatMatter: "yang Bermakna",
-    heroDescription:
-      "Saya menciptakan aplikasi web dan mobile yang profesional serta fungsional dengan teknologi modern dan pengalaman pengguna yang inovatif.",
-    heroDescriptionLong:
-      "Saya menciptakan aplikasi web dan mobile yang profesional serta fungsional dengan teknologi modern dan pengalaman pengguna yang inovatif. Bersemangat dalam menciptakan solusi yang memecahkan masalah.",
-    curriculumVitae: "Curriculum Vitae",
+    // Hero
+    heroTitleLead: "Terus belajar hal baru.",
+    heroTitleAccent: "Mudah beradaptasi.",
+    heroTitleEnd: "Siap berkontribusi.",
+    heroIntro:
+      "Lulusan Teknik Informatika dengan pemahaman dalam pengelolaan data dan administrasi, serta kemampuan analisis, perancangan, dan pengembangan sistem. Memiliki pengalaman dalam proyek pengembangan aplikasi dan kegiatan operasional perusahaan.",
+    viewExperience: "Lihat pengalaman",
     getInTouch: "Hubungi Saya",
-    yearsExperience: "Tahun Pengalaman",
-    projects: "Proyek",
 
-    // Skills Section
-    mySkills: "Keahlian Saya",
-    frontend: "Sistem Frontend",
-    backend: "Sistem Backend",
-    database: "Basis Data",
-    devops: "DevOps",
-    frontendDesc:
-      "Menciptakan antarmuka pengguna yang fungsional dan responsif",
-    backendDesc:
-      "Membangun dan memberikan solusi dari sisi server yang kuat dan andal",
-    databaseDesc: "Merancang dan mengimplementasikan basis data yang efisien",
-    devopsDesc:
-      "Memastikan agar penerapan dan penskalaan sistem berjalan dengan lancar",
+    mySkills: "Keahlian",
+    skillsIntro:
+      "Cakupan kemampuan: administrasi, analisis, komunikasi, dan penggunaan perangkat digital.",
+    workIntro:
+      "Beberapa proyek di bidang pengembangan aplikasi dan perangkat digital.",
 
-    // Work Section
-    myWork: "Karya Saya",
+    // Pengalaman dan kredensial
+    experienceTitle: "Pengalaman & Proyek",
+    experienceIntro:
+      "Pengalaman profesional dan proyek yang dikerjakan.",
+    educationLanguagesTitle: "Pendidikan & Bahasa",
+    educationLanguagesIntro: "Riwayat pendidikan formal dan kemampuan bahasa.",
+    workExperience: "Pengalaman Profesional",
+    educationTitle: "Pendidikan",
+    languagesTitle: "Bahasa",
+    trainingTitle: "Pelatihan",
+    certificationTitle: "Sertifikasi",
+    achievementTitle: "Pencapaian",
+    credentialsTitle: "Pelatihan, Sertifikasi, dan Pencapaian",
+    credentialsIntro: "Pilih bagian untuk melihat detailnya.",
+    evidenceCaption: "Dokumentasi terkait",
+    evidenceImageAlt: "Placeholder bukti dengan orientasi landscape",
 
-    // About Section
-    aboutMe: "Tentang Saya",
-    myJourney: "Perjalanan Saya",
-    myStatsPassions: "Statistik & Minat Saya",
-    whatDrivesMe: "Yang Memotivasi Saya",
-    yearsOfExperience: "Tahun pengalaman",
-    projectsCompleted: "Proyek diselesaikan",
-    awardsReceived: "Penghargaan diterima",
-    hoursOfCoding: "Jam pemrograman",
-
-    // About Journey
-    androidDeveloper: "Pengembang Android",
-    androidDevDesc:
-      "Mengembangkan dan memelihara aplikasi Android native dengan fokus pada kinerja, skalabilitas, dan pengalaman pengguna yang lancar menggunakan Kotlin dan Java.",
-    ecommerceOutreach: "Penyuluhan Aplikasi E-Commerce",
-    ecommerceDesc:
-      "Mengadakan pelatihan dan penyuluhan tentang pemanfaatan aplikasi e-commerce untuk meningkatkan penjualan daring bagi siswa di SMK Negeri 2 Kota Depok.",
-    fullStackDevRole: "Pengembang Full Stack",
-    fullStackDesc:
-      "Memimpin tim lintas fungsi dalam membangun dan menerapkan aplikasi web yang dapat diskalakan, mengawasi pengembangan antarmuka pengguna dan backend dengan teknologi modern seperti React, Node.js, dan infrastruktur cloud.",
-
-    // Passions
-    innovationTitle: "Inovasi & Pemecahan Masalah",
-    innovationDesc:
-      "Bersemangat dalam menemukan solusi kreatif untuk tantangan kompleks dan membangun produk yang berdampak.",
-    continuousTitle: "Pembelajaran Berkelanjutan",
-    continuousDesc:
-      "Selalu ingin belajar teknologi baru dan meningkatkan keterampilan yang ada untuk tetap unggul di industri.",
-    creatingTitle: "Menciptakan Dampak",
-    creatingDesc:
-      "Senang berkontribusi pada proyek sumber terbuka dan berbagi pengetahuan dengan komunitas pengembang.",
-
-    // Contact Section
+    // Kontak
     getInTouchTitle: "Hubungi Saya",
     contactInfo: "Informasi Kontak",
     connectWithMe: "Terhubung dengan Saya",
     connectDesc:
-      "Silakan hubungi saya melalui saluran media sosial atau terhubung dengan saya secara daring.",
-    sendMessage: "Kirim Pesan kepada Saya",
+      "Silakan hubungi saya lewat email atau WhatsApp, atau kunjungi GitHub saya.",
+    sendMessage: "Kirim Pesan",
     name: "Nama",
     email: "Email",
     message: "Pesan",
@@ -205,28 +144,26 @@ export const translations = {
     emailLabel: "Email",
     phoneLabel: "Telepon",
     locationLabel: "Lokasi",
+    allRightsReserved: "Hak cipta dilindungi.",
 
-    // Footer
-    allRightsReserved: "Seluruh hak cipta dilindungi.",
-
-    // Project Titles & Descriptions
-    inventoryTitle: "Sistem Manajemen Persediaan",
-    inventoryDesc:
-      "Aplikasi web lengkap yang dirancang untuk mengelola stok produk, melacak tingkat persediaan, dan menghasilkan laporan waktu nyata untuk operasi gudang yang efisien.",
+    // Karya terpilih
+    radeanTitle: "Toko Online Radean Shoes",
+    radeanDesc:
+      "Toko sepatu online dengan katalog produk, keranjang dan checkout, pesanan serta ulasan pelanggan, dan panel admin untuk katalog, voucher, serta pembayaran Midtrans.",
+    uvAnimToolsTitle: "UVAnimTools",
+    uvAnimToolsDesc:
+      "Add-on Blender yang mengubah video MP4 menjadi texture atlas dan membuat material animasi UV dengan keyframe per frame.",
     hatTitle: "E-Commerce Topi Kustom",
     hatDesc:
-      "Situs web e-commerce untuk memesan topi yang dipersonalisasi dengan desain kustom, dibangun dengan tumpukan teknologi modern.",
-    busTitle: "Aplikasi Manajemen Bus",
-    busDesc:
-      "Aplikasi mobile berbasis Flutter untuk mengelola bus, karyawan, dan rute untuk perusahaan transportasi.",
-    companyTitle: "Situs Web Profil Perusahaan",
-    companyDesc:
-      "Situs web profil perusahaan yang responsif dan modern dibangun dengan Next.js, React, dan Tailwind CSS untuk menampilkan informasi bisnis, layanan, dan detail kontak.",
-    portfolioTitle: "Situs Web Portofolio Pribadi",
+      "Situs e-commerce untuk memesan topi dengan desain yang dipersonalisasi.",
+    asarHumanityTitle: "Sistem Manajemen Aset & Pelaporan Program",
+    asarHumanityDesc:
+      "Platform terpusat untuk administrasi aset, peminjaman dan pengembalian inventaris, dokumentasi kegiatan, serta pelaporan program Asar Humanity.",
+    portfolioTitle: "Situs Portofolio Pribadi",
     portfolioDesc:
-      "Situs web portofolio pribadi yang responsif untuk menampilkan proyek, keahlian, dan pengalaman saya.",
+      "Portofolio responsif berisi karya, keahlian, dan pengalaman saya.",
     stockTitle: "Aplikasi Stock Opname Gudang",
     stockDesc:
-      "Aplikasi Android yang dibangun dengan Java untuk melakukan stock opname waktu nyata dan pelacakan persediaan di gudang atau lingkungan ritel.",
+      "Aplikasi Android untuk mencatat stock opname dan memantau persediaan gudang.",
   },
 };
