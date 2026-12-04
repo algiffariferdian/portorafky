@@ -24,7 +24,7 @@ const Footer = () => {
     >
       <div className="max-w-7xl mx-auto flex flex-col items-center justify-center">
         <motion.div whileHover={{ scale: 1.05 }} className="flex items-center space-x-2 mb-4">
-          <img src="/icon.png" alt="" className="h-7 w-7 object-contain" />{" "}
+          <img src={`${import.meta.env.BASE_URL}icon.png`} alt="" className="h-7 w-7 object-contain" />{" "}
           <span className={`text-lg ml-1 ${isDarkMode ? "text-gray-200" : "text-gray-900"}`}>
             Rafky Ferdian Algiffari
           </span>

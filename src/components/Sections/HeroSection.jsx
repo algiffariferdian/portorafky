@@ -81,7 +81,7 @@ const HeroSection = () => {
           style={{ maxWidth: "min(440px, calc(75svh - 100px))" }}
         >
           <img
-            src="/Pass%20Foto.jpeg"
+            src={`${import.meta.env.BASE_URL}Pass%20Foto.jpeg`}
             alt={currentLanguage === "id" ? "Foto Rafky Ferdian Algiffari" : "Portrait of Rafky Ferdian Algiffari"}
             fetchPriority="high"
             className="aspect-[3/4] w-full rounded-xl border border-black/10 object-cover"

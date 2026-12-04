@@ -44,7 +44,7 @@ const Navbar = () => {
           whileHover={{ scale: 1.05 }}
           className="flex items-center space-x-2"
         >
-          <img src="/icon.png" alt="" className="h-6 w-6 object-contain sm:h-7 sm:w-7" />{" "}
+          <img src={`${import.meta.env.BASE_URL}icon.png`} alt="" className="h-6 w-6 object-contain sm:h-7 sm:w-7" />{" "}
           <span
             className={`whitespace-nowrap text-sm sm:ml-1 sm:text-lg ${
               isDarkMode ? "text-gray-200" : "text-gray-900"
