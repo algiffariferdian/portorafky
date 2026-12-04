@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowRight, Mail } from "lucide-react";
+import { Download, Mail } from "lucide-react";
 import { useTheme } from "../../context/ThemeContext";
 import { useLanguage } from "../../context/LanguageContext";
 import { translations } from "../../utils/translations";
@@ -38,14 +38,14 @@ const HeroSection = () => {
           </p>
 
           <div className="mt-4 flex flex-wrap justify-center gap-2 sm:mt-5 lg:mt-7 lg:gap-3 lg:justify-start">
-            <button
-              type="button"
-              onClick={() => scrollToSection("experience")}
+            <a
+              href={`${import.meta.env.BASE_URL}CV_Rafky%20Ferdian%20Algiffari.pdf`}
+              download="CV_Rafky_Ferdian_Algiffari.pdf"
               className="inline-flex items-center gap-2 rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white transition hover:bg-blue-700 sm:px-4 sm:py-2.5 sm:text-base lg:px-5 lg:py-3"
             >
-              {t.viewExperience}
-              <ArrowRight size={17} aria-hidden="true" />
-            </button>
+              {t.curriculumVitae}
+              <Download size={17} aria-hidden="true" />
+            </a>
             <button
               type="button"
               onClick={() => scrollToSection("contact")}

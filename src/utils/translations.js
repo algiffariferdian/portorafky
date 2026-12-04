@@ -18,7 +18,7 @@ export const translations = {
     heroTitleEnd: "Ready to contribute.",
     heroIntro:
       "An Informatics graduate with an understanding of data management and administration, plus skills in analysis, system design, and development. Experienced in application projects and company operations.",
-    viewExperience: "View Experience",
+    curriculumVitae: "Curriculum Vitae",
     getInTouch: "Get in Touch",
 
     mySkills: "Strength",
@@ -101,7 +101,7 @@ export const translations = {
     heroTitleEnd: "Siap berkontribusi.",
     heroIntro:
       "Lulusan Teknik Informatika dengan pemahaman dalam pengelolaan data dan administrasi, serta kemampuan analisis, perancangan, dan pengembangan sistem. Memiliki pengalaman dalam proyek pengembangan aplikasi dan kegiatan operasional perusahaan.",
-    viewExperience: "Lihat pengalaman",
+    curriculumVitae: "Curriculum Vitae",
     getInTouch: "Hubungi Saya",
 
     mySkills: "Keahlian",
